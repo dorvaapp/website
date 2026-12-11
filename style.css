@@ -63,7 +63,7 @@ nav.main a:hover { color: var(--text); }
 .btn:hover { background: var(--orange-2); }
 @media (max-width: 820px) {
   .hero .wrap { grid-template-columns: 1fr; }
-  .hero .logo-big { max-width: 260px; }
+  .hero .logo-big { max-width: 260px; margin: 8px auto 0; }
 }
 
 /* Sections */
